@@ -7,6 +7,11 @@
       "description": "Review Terraform provider updates by hand",
       "matchManagers": ["terraform"],
       "automerge": false
+    },
+    {
+      "description": "Keep internal_testing/docker-compose.yml pinned to the API-contract LiteLLM and Postgres test images",
+      "matchFileNames": ["internal_testing/docker-compose.yml"],
+      "enabled": false
     }
   ]
 }
