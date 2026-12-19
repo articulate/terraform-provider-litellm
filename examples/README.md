@@ -15,7 +15,7 @@ This directory contains example configurations for the LiteLLM Terraform provide
 
 ## Prerequisites and Compatibility
 
-Every runnable example pins the published source `terraform.articulate.team/articulate/litellm`, requires Terraform >= 1.1.0, and constrains the provider to `>= 3.0.0, < 4.0.0`. Provider development requires Go >= 1.24.0. The provider is tested against exactly LiteLLM 1.104.0.
+Every runnable example pins the published source `terraform.articulate.team/articulate/litellm`, requires Terraform >= 1.1.0, and constrains the provider to `>= 3.0.0, < 4.0.0`. Provider development requires Go >= 1.25.0. The provider is tested against exactly LiteLLM 1.104.0.
 
 The global client baseline does not require 1.11.0. Only configurations using the optional write-only `key_wo` or key/user `send_invite_email` attributes require Terraform >= 1.11.0.
 

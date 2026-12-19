@@ -13,7 +13,7 @@ const (
 
 	// Baseline client and development versions.
 	TerraformMinimum = "1.1.0"
-	GoMinimum        = "1.24.0"
+	GoMinimum        = "1.25.0"
 
 	// WriteOnlyClientMinimum applies only when optional write-only attributes are
 	// configured. It is deliberately not the global client minimum.

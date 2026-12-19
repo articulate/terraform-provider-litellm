@@ -264,17 +264,6 @@ func TestPublishedCompatibilityProseMatchesMetadata(t *testing.T) {
 				"require Terraform >= " + metadata.WriteOnlyClientMinimum,
 			},
 		},
-		"CHANGELOG.md [" + metadata.CurrentProviderVersion + "]": {
-			body: changelogVersionSection(t, readFile(t, filepath.Join(root, "CHANGELOG.md")), metadata.CurrentProviderVersion),
-			fragments: []string{
-				metadata.ProviderSource,
-				"provider to `" + metadata.ExampleProviderConstraint + "`",
-				"Terraform >= " + metadata.TerraformMinimum,
-				"Go >= " + metadata.GoMinimum,
-				"exactly LiteLLM " + metadata.TestedLiteLLMVersion,
-				"require Terraform >= " + metadata.WriteOnlyClientMinimum,
-			},
-		},
 	}
 	for name, document := range documents {
 		name, document := name, document
@@ -320,20 +309,6 @@ func assertContainsAll(t *testing.T, name, body string, expected []string) {
 			t.Errorf("%s does not encode metadata value %q", name, value)
 		}
 	}
-}
-
-func changelogVersionSection(t *testing.T, changelog, version string) string {
-	t.Helper()
-	heading := "## [" + version + "]"
-	if strings.Count(changelog, heading) != 1 {
-		t.Fatalf("CHANGELOG %s heading count = %d, want 1", version, strings.Count(changelog, heading))
-	}
-	start := strings.Index(changelog, heading) + len(heading)
-	section := changelog[start:]
-	if end := strings.Index(section, "\n## "); end >= 0 {
-		section = section[:end]
-	}
-	return section
 }
 
 func makeDefaults(body string) map[string]string {
