@@ -64,7 +64,7 @@ resource "litellm_key" "dev_key" {
 
 ## Compatibility and Upgrades
 
-The baseline client is Terraform 1.1.0 or later (provider protocol 6.0). Terraform 1.0 is unsupported because its `ignore_changes` planning behavior can erase omitted-versus-empty map intent before provider dispatch. Provider development requires Go 1.24.0 or later. The acceptance harness tests exactly LiteLLM 1.104.0.
+The baseline client is Terraform 1.1.0 or later (provider protocol 6.0). Terraform 1.0 is unsupported because its `ignore_changes` planning behavior can erase omitted-versus-empty map intent before provider dispatch. Provider development requires Go 1.25.0 or later. The acceptance harness tests exactly LiteLLM 1.104.0.
 
 The optional write-only attributes `litellm_key.key_wo`, `litellm_key.send_invite_email`, `litellm_user.send_invite_email`, and `litellm_jwt_key_mapping.key_wo` require Terraform 1.11.0 or later only when configured; they do not raise the global client minimum. `litellm_jwt_key_mapping.key_hash` maps a key without a write-only attribute. Run `terraform init -upgrade` after updating the provider constraint.
 

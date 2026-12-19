@@ -13,7 +13,7 @@ For security vulnerabilities, follow the [Articulate security policy](https://gi
 
 ## Development setup
 
-Development requires Go 1.24 or newer. Terraform 1.1 or newer is supported. The tested backend is LiteLLM 1.104.0.
+Development requires Go 1.25 or newer. Terraform 1.1 or newer is supported. The tested backend is LiteLLM 1.104.0.
 
 ```bash
 git clone https://github.com/articulate/terraform-provider-litellm.git

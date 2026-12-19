@@ -94,7 +94,7 @@ service accounts, and write-only keys.
 ## Compatibility
 
 - [Terraform](https://developer.hashicorp.com/terraform/install) >= 1.1.0 (provider protocol 6.0)
-- [Go](https://go.dev/doc/install) >= 1.24.0 for provider development
+- [Go](https://go.dev/doc/install) >= 1.25.0 for provider development
 - Tested backend: exactly LiteLLM 1.104.0
 
 Terraform 1.0 is unsupported. Its `ignore_changes` planning behavior can erase
